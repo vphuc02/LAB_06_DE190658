@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  min-height: 90vh;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding-bottom: 2rem;
+  position: relative;
+}
+
+/* Navbar */
+.navbar {
+  padding: 15px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.nav-links li a:hover {
+  color: #111827;
+}
+
+/* Banner */
+.banner {
+  background-color: #272c33;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  margin: 20px;
+}
+
+.banner h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* Main Content */
+.main-content {
+  padding: 0 20px;
+}
+
+/* Quiz View */
+.question-container {
+  padding: 20px;
+}
+
+.question-container h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.option-btn-wrapper {
+  background-color: #dbeafe;
+  border-radius: 4px;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.option-btn-wrapper:hover {
+  background-color: #bfdbfe;
+}
+
+.option-btn-wrapper input[type="radio"] {
+  cursor: pointer;
+}
+
+.option-btn-wrapper label {
+  cursor: pointer;
+  color: #374151;
+  font-size: 14px;
+  width: 100%;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 40px;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 20px 0;
+  width: max-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pagination button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pagination button:hover {
+  background-color: #2563eb;
+}
+
+/* Footer Buttons */
+.footer-buttons {
+  position: absolute;
+  bottom: 20px;
+  left: 40px;
+  display: flex;
+  gap: 5px;
+}
+
+.footer-btn {
+  background-color: #06b6d4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.footer-btn:hover {
+  background-color: #0891b2;
+}
+
+/* Review View Grid */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 5px;
+  margin: 40px 20px;
+}
+
+.review-card {
+  background-color: #d1fae5;
+  padding: 15px 10px;
+  border-radius: 4px;
+  text-align: left;
+  border: 1px solid #a7f3d0;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.review-card p {
+  color: #065f46;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.review-card strong {
+  color: #064e3b;
+  font-size: 14px;
+}
+
+/* Result View */
+.result-list {
+  padding: 0 20px 60px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.result-card {
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.correct-card {
+  background-color: #d1fae5;
+  border: 1px solid #a7f3d0;
+}
+
+.incorrect-card {
+  background-color: #fee2e2;
+  border: 1px solid #fecaca;
+}
+
+.result-card h3 {
+  padding: 15px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.result-options {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result-option-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.result-option-wrapper label {
+  font-size: 14px;
+}
+
+.right-answer-block {
+  background-color: #cbd5e1;
+  padding: 10px 20px;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #1e293b;
+  border-radius: 4px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+/* Make banner take full width in Review and Result views as well */
+.review-view .banner, .result-view .banner {
+  margin-bottom: 40px;
+}
